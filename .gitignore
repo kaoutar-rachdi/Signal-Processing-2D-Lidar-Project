@@ -1,0 +1,13 @@
+Dataset/
+*.npy
+*.vvp
+*.vcd
+*.sof
+*.pof
+*.jdi
+*.rpt
+*.summary
+db/
+incremental_db/
+output_files/
+result.zip
