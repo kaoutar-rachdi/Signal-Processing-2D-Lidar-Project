@@ -202,10 +202,6 @@ It covers the main stages of the processing pipeline, from dataset exploration a
 
 The Simulink validation and fixed-point quantization study provide additional perspectives for a potential embedded or hardware-oriented implementation.
 
-## Authors
-
-**Kaoutar Rachdi**  
-**Hassan Ouammou**
 
 Master's Degree in Computer Engineering and Embedded Systems  
 Faculty of Sciences, Agadir, Morocco
